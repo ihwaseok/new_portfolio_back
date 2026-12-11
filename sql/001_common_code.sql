@@ -13,6 +13,7 @@ CREATE TABLE IF NOT EXISTS common_code (
 -- 재실행해도 운영자가 변경한 값은 덮어쓰지 않습니다.
 INSERT INTO common_code (CODE_GROUP, CODE, CODE_NM, CODE_VALUE, SORT_NO)
 VALUES
+    ('PORTFOLIO', 'DEFAULT_EXPANDED_MENU_IDS', 'Initially expanded menu IDs (comma separated)', '', 3),
     ('PORTFOLIO', 'DEFAULT_OPEN_MENU_ID', '처음 펼칠 메뉴 ID', '001', 1),
     ('PORTFOLIO', 'DEFAULT_OPEN_NOTE_ID', '첫 문서를 열 부모 메뉴 ID', '001_001', 2)
 ON DUPLICATE KEY UPDATE CODE = VALUES(CODE);
